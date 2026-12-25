@@ -1,26 +1,26 @@
-# Python Programming Internship – CodeSoft
+# CodeSoft – Python Programming Internship
 
 ## About
-This repository contains Python programming tasks completed as part of my internship at CodeSoft.
+This repository contains the Python programming tasks completed as part of my Python Programming Internship at CodeSoft.
 
-## Tasks Completed
-- **Task 1:** Python programming practice
-- **Task 2:** Python programming practice
-- **Task 3:** Python programming practice
-- **Task 4:** Python programming practice
-- **Task 5:** Python programming practice
+## Internship Tasks
+- Task 1 – Python Programming
+- Task 2 – Python Programming
+- Task 3 – Python Programming
+- Task 4 – Python Programming
+- Task 5 – Python Programming
 
-## Skills Practiced
+## Skills Demonstrated
 - Python Programming
 - Problem Solving
 - Logical Thinking
-- Writing and Organizing Code
+- Application Development
 
-## Tools Used
+## Tools & Technologies
 - Python
-- Jupyter Notebook / Python IDE
+- GitHub
 
 ## Author
 Kanchi Supraja
 
-**GitHub:** https://github.com/sushma2006kanchi-ai
+[GitHub Profile](https://github.com/sushma2006kanchi-ai)
